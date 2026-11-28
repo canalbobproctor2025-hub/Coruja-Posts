@@ -47,7 +47,9 @@ function esperar(id, rotulo) {
 
 function jaPublicado(legenda) {
   const r = api('GET', `${IG}/media`, { fields: 'caption,timestamp', limit: '15' });
-  return (r.data || []).some((m) => (m.caption || '').trim() === legenda.trim());
+  // Compara o início da legenda: edições manuais no final não geram post repetido
+  const inicio = (s) => (s || '').trim().slice(0, 80);
+  return (r.data || []).some((m) => inicio(m.caption) === inicio(legenda));
 }
 
 function criarConteiner(item) {
