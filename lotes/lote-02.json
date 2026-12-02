@@ -1,0 +1,151 @@
+[
+ {"id":"2026-12-03-08","tipo":"simples",
+  "quadro":{"tipo":"frase","titulo":"Coisas que ninguém te conta sobre a paz interior:","corpo":"1. Ela não é ausência de problemas.<br><br>2. Ela exige perder algumas discussões.<br><br>3. Ela começa quando você para de se explicar demais.<br><br>4. Ela é silenciosa, e por isso tanta gente não percebe quando a encontra."},
+  "legenda":"Paz interior não é uma vida sem tempestades. É aprender a não se afogar em cada uma delas.\n\nQual desses pontos você ainda está aprendendo? 🦉\n\n#pazinterior #psicologia #autoconhecimento #saudemental #reflexão #filosofia #equilíbrioemocional"},
+
+ {"id":"2026-12-03-12","tipo":"reel","audio":"audio/2026-12-03-12.mp3",
+  "quadros":[
+   {"texto":"Você tem medo do silêncio"},
+   {"texto":"porque é nele que os pensamentos aparecem."},
+   {"texto":"Mas é também no silêncio que eles se organizam."},
+   {"texto":"Pare de fugir de você mesmo.","destaque":"Fique um pouco."},
+   {"texto":"O que dói, quando é ouvido,","destaque":"começa a doer menos."}],
+  "legenda":"A gente enche cada minuto de barulho: tela, música, notificação. Tudo para não ficar a sós com o que sente.\n\nMas aquilo que você evita ouvir continua falando, só que mais baixo e por mais tempo.\n\nHoje, experimente cinco minutos de silêncio. 🦉\n\n#silêncio #autoconhecimento #psicologia #saudemental #ansiedade #reflexão"},
+
+ {"id":"2026-12-03-19","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 ideias de","nome":"Sêneca","sub":"sobre o tempo que você tem"},
+   {"tipo":"slide","n":"1","titulo":"A vida não é curta","corpo":"Sêneca escreveu que não recebemos uma vida breve: nós a tornamos breve, desperdiçando-a.<br><br>O problema raramente é a falta de tempo."},
+   {"tipo":"slide","n":"2","titulo":"Proteja o seu tempo","corpo":"As pessoas guardam com cuidado o dinheiro e entregam o tempo a qualquer um.<br><br>E o tempo é o único bem que não volta."},
+   {"tipo":"slide","n":"3","titulo":"Não adie a vida","corpo":"Quem vive esperando o amanhã perde o hoje.<br><br>E o hoje é o único dia que você tem, de fato, nas mãos."},
+   {"tipo":"fim","frase":"Não espere a vida começar.<br>Ela já começou.","cta":"Salve para reler quando precisar.<br>Siga @corujaanalitica"}],
+  "legenda":"Sêneca escreveu \"Sobre a brevidade da vida\" há quase dois mil anos. A tese dele continua atual: a vida é longa o bastante, se soubermos usá-la.\n\nPara onde está indo o seu tempo? 🦉\n\n#seneca #estoicismo #filosofia #tempo #autoconhecimento #reflexão #psicologia"},
+
+ {"id":"2026-12-04-08","tipo":"reel","audio":"audio/2026-12-04-08.mp3",
+  "quadros":[
+   {"texto":"Epicteto nasceu escravizado"},
+   {"texto":"e se tornou um dos maiores filósofos da Antiguidade."},
+   {"texto":"","destaque":"“Não são as coisas que nos perturbam, mas o que pensamos sobre elas.”"},
+   {"texto":"Você nem sempre escolhe o que acontece."},
+   {"texto":"Mas pode escolher","destaque":"o que isso significa."}],
+  "legenda":"Epicteto viveu boa parte da vida sem liberdade sobre o próprio corpo, e ainda assim ensinou que ninguém poderia tirar dele a liberdade de julgar os acontecimentos.\n\nEssa ideia atravessou dois mil anos e chegou à psicologia moderna.\n\nSalve para lembrar no próximo dia difícil. 🦉\n\n#epicteto #estoicismo #filosofia #psicologia #ansiedade #reflexão"},
+
+ {"id":"2026-12-04-12","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 armadilhas da","nome":"mente ansiosa","sub":"e como reconhecê-las"},
+   {"tipo":"slide","n":"1","titulo":"Catastrofizar","corpo":"Imaginar o pior cenário e tratá-lo como o mais provável.<br><br>Uma dor de cabeça vira doença grave. Um atraso vira o fim de tudo."},
+   {"tipo":"slide","n":"2","titulo":"Ler mentes","corpo":"Acreditar que sabe o que os outros pensam, quase sempre algo ruim sobre você.<br><br>\"Ela não respondeu porque está brava comigo.\""},
+   {"tipo":"slide","n":"3","titulo":"Tudo ou nada","corpo":"Ver a vida em preto e branco.<br><br>\"Se não for perfeito, é um fracasso.\" Entre os dois extremos existe quase tudo o que é real."},
+   {"tipo":"fim","frase":"Pensamento não é fato.<br>É só um pensamento.","cta":"Salve para reler quando precisar.<br>Siga @corujaanalitica"}],
+  "legenda":"A psicologia chama esses padrões de distorções cognitivas. Todos nós caímos neles, mas a mente ansiosa cai com mais frequência.\n\nReconhecer a armadilha já tira metade da força dela.\n\nQual dessas é a mais comum para você? 🦉\n\n#ansiedade #psicologia #saudemental #terapiacognitiva #autoconhecimento #pensamentos #reflexão"},
+
+ {"id":"2026-12-04-19","tipo":"simples",
+  "quadro":{"tipo":"threads","texto":"Algumas pessoas não vão te entender. E tudo bem.\n\nVocê não precisa se explicar para quem já decidiu te interpretar mal.\n\nO tempo, o silêncio e a sua coerência falam por você.\n\nGuarde a sua energia para quem chega com vontade de entender, não de julgar."},
+  "legenda":"Nem toda conversa merece a sua defesa. Algumas merecem apenas o seu silêncio. 🦉\n\nEnvie para alguém que se cobra demais para ser compreendido.\n\n#maturidadeemocional #psicologia #autoconhecimento #limites #reflexão #saudemental"},
+
+ {"id":"2026-12-05-08","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 sinais de","nome":"ansiedade","sub":"que quase ninguém percebe"},
+   {"tipo":"slide","n":"1","titulo":"Procrastinar","corpo":"Às vezes não é preguiça. É medo de não fazer bem o suficiente.<br><br>Adiar alivia por alguns minutos e pesa por dias."},
+   {"tipo":"slide","n":"2","titulo":"Querer controlar tudo","corpo":"Planejar cada detalhe pode ser uma forma de tentar silenciar o medo do imprevisível.<br><br>Mas a vida não cabe numa planilha."},
+   {"tipo":"slide","n":"3","titulo":"Cansaço sem explicação","corpo":"Ficar em alerta o dia inteiro consome energia, mesmo parado.<br><br>Pensar demais também cansa."},
+   {"tipo":"fim","frase":"Se você se reconheceu, não é defeito.<br>É um sinal para cuidar de você.","cta":"Se esses sinais forem frequentes, converse com um profissional.<br>Siga @corujaanalitica"}],
+  "legenda":"A ansiedade nem sempre aparece como crise. Muitas vezes ela se disfarça de preguiça, de perfeccionismo ou de um cansaço que o sono não resolve.\n\nEste post não é um diagnóstico, é um convite para se observar com mais gentileza. 🦉\n\n#ansiedade #saudemental #psicologia #autoconhecimento #procrastinação #autocuidado"},
+
+ {"id":"2026-12-05-12","tipo":"simples",
+  "quadro":{"tipo":"frase","titulo":"Sinais de que você está se curando:","corpo":"1. Você reage menos e observa mais.<br><br>2. Você não precisa contar a sua dor para todo mundo.<br><br>3. Você reconhece quando precisa descansar.<br><br>4. Você perdoa sem precisar voltar.<br><br>5. Você gosta da sua própria companhia."},
+  "legenda":"A cura raramente é barulhenta. Ela aparece nos detalhes: numa reação que não veio, num limite que você colocou, numa noite em que dormiu em paz.\n\nQuantos desses você já percebe em você? 🦉\n\n#cura #autoconhecimento #psicologia #saudemental #maturidadeemocional #reflexão"},
+
+ {"id":"2026-12-05-19","tipo":"reel","audio":"audio/2026-12-05-19.mp3",
+  "quadros":[
+   {"texto":"Ninguém te ensinou a desacelerar."},
+   {"texto":"Te ensinaram a produzir, a correr, a responder rápido."},
+   {"texto":"Mas o corpo cobra.","destaque":"E sempre cobra com juros."},
+   {"texto":"Descansar antes de quebrar","destaque":"também é inteligência."}],
+  "legenda":"Descanso não é prêmio por ter feito tudo. É condição para continuar.\n\nNeste fim de semana, permita-se fazer menos, sem culpa. 🦉\n\nEnvie para quem vive no modo acelerado.\n\n#descanso #esgotamento #saudemental #psicologia #autocuidado #ansiedade"},
+
+ {"id":"2026-12-06-08","tipo":"simples",
+  "quadro":{"tipo":"threads","texto":"Há um tipo de cansaço que o sono não resolve.\n\nÉ o cansaço de fingir que está tudo bem. De ser forte o tempo todo. De carregar o que ninguém vê.\n\nEsse cansaço não se cura dormindo. Se cura sendo honesto.\n\nCom você mesmo, primeiro.\n\nTalvez hoje você não precise de mais força. Precise de mais verdade."},
+  "legenda":"Ser forte o tempo todo também é um peso. Você pode baixar a guarda, pelo menos com você mesmo. 🦉\n\n#cansaçoemocional #saudemental #psicologia #autoconhecimento #reflexão #autocuidado"},
+
+ {"id":"2026-12-06-12","tipo":"reel","audio":"audio/2026-12-06-12.mp3",
+  "quadros":[
+   {"texto":"Você compara os seus bastidores","destaque":"com o palco dos outros."},
+   {"texto":"Ninguém posta a noite sem dormir, a conta atrasada, o choro no banho."},
+   {"texto":"Você não está atrasado."},
+   {"texto":"Está vivendo","destaque":"a sua própria história."}],
+  "legenda":"A rede social mostra o melhor ângulo da vida de todo mundo. A sua, você conhece por inteiro.\n\nComparar as duas nunca vai ser justo com você.\n\nVocê está no seu tempo. 🦉\n\n#comparação #redessociais #saudemental #psicologia #autoestima #reflexão"},
+
+ {"id":"2026-12-06-19","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 ensinamentos de","nome":"Epicuro","sub":"sobre uma vida feliz e simples"},
+   {"tipo":"slide","n":"1","titulo":"Prazer é paz, não excesso","corpo":"Para Epicuro, a felicidade não estava no luxo.<br><br>Estava na ausência de dor no corpo e de perturbação na alma."},
+   {"tipo":"slide","n":"2","titulo":"A amizade é essencial","corpo":"Ele considerava a amizade um dos maiores bens da vida.<br><br>Ninguém atravessa bem a vida sozinho."},
+   {"tipo":"slide","n":"3","titulo":"Deseje menos","corpo":"Muito do nosso sofrimento vem de desejos sem fim.<br><br>Quem precisa de pouco é mais difícil de abalar."},
+   {"tipo":"fim","frase":"Às vezes, a vida boa<br>é a vida simples.","cta":"Salve para reler quando precisar.<br>Siga @corujaanalitica"}],
+  "legenda":"Epicuro é lembrado, injustamente, como o filósofo dos excessos. Na verdade, ele defendia uma vida simples, tranquila e cercada de amigos.\n\nQual desses ensinamentos faz mais falta hoje? 🦉\n\n#epicuro #filosofia #felicidade #vidasimples #autoconhecimento #reflexão #psicologia"},
+
+ {"id":"2026-12-07-08","tipo":"reel","audio":"audio/2026-12-07-08.mp3",
+  "quadros":[
+   {"texto":"Viktor Frankl sobreviveu aos campos de concentração nazistas."},
+   {"texto":"E escreveu que tudo pode ser tirado de uma pessoa, menos uma coisa:"},
+   {"texto":"","destaque":"a liberdade de escolher a própria atitude."},
+   {"texto":"Essa liberdade","destaque":"ainda é sua."}],
+  "legenda":"Viktor Frankl, psiquiatra austríaco, escreveu \"Em busca de sentido\" depois de sobreviver ao Holocausto. A ideia central do livro: mesmo quando não podemos mudar a situação, ainda podemos escolher como enfrentá-la.\n\nComece a semana lembrando disso. 🦉\n\n#viktorfrankl #sentido #psicologia #filosofia #resiliência #reflexão"},
+
+ {"id":"2026-12-07-12","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 perguntas para","nome":"antes de dormir","sub":"inspiradas nos estoicos"},
+   {"tipo":"slide","n":"1","titulo":"O que dependia de mim hoje?","corpo":"Separe o que estava nas suas mãos do que não estava.<br><br>O resto, aprenda a soltar."},
+   {"tipo":"slide","n":"2","titulo":"Onde eu poderia ter agido melhor?","corpo":"Sem culpa e sem crueldade.<br><br>Só para aprender e tentar diferente amanhã."},
+   {"tipo":"slide","n":"3","titulo":"O que foi bom hoje?","corpo":"Mesmo num dia difícil, algo pequeno merece ser lembrado.<br><br>A mente ansiosa esquece o que deu certo."},
+   {"tipo":"fim","frase":"Sêneca fazia um exame assim<br>todas as noites, antes de dormir.","cta":"Salve e experimente hoje à noite.<br>Siga @corujaanalitica"}],
+  "legenda":"Sêneca contava que, ao apagar a luz, revisava o próprio dia, sem se condenar, apenas para se conhecer melhor.\n\nTrês perguntas. Cinco minutos. Uma mente mais organizada para dormir.\n\nVai experimentar hoje? 🦉\n\n#estoicismo #seneca #diário #autoconhecimento #ansiedade #sono #reflexão"},
+
+ {"id":"2026-12-07-19","tipo":"simples",
+  "quadro":{"tipo":"frase","titulo":"Hábitos silenciosos de pessoas emocionalmente fortes:","corpo":"1. Elas não tomam tudo como pessoal.<br><br>2. Elas sabem ficar sozinhas sem se sentir sós.<br><br>3. Elas pedem ajuda sem vergonha.<br><br>4. Elas aceitam que nem todos vão gostar delas.<br><br>5. Elas celebram pequenas vitórias."},
+  "legenda":"Força emocional não é não sentir. É sentir e, mesmo assim, não se perder de si.\n\nQual desses hábitos você quer cultivar? 🦉\n\n#inteligenciaemocional #psicologia #autoconhecimento #maturidadeemocional #saudemental #reflexão"},
+
+ {"id":"2026-12-08-08","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 ideias de","nome":"Aristóteles","sub":"para viver com mais equilíbrio"},
+   {"tipo":"slide","n":"1","titulo":"Somos o que repetimos","corpo":"Para Aristóteles, as virtudes se formam pelo hábito.<br><br>Ninguém nasce paciente ou corajoso: aprende praticando."},
+   {"tipo":"slide","n":"2","titulo":"O caminho do meio","corpo":"A coragem fica entre a covardia e a imprudência.<br><br>Quase toda virtude é um equilíbrio entre dois excessos."},
+   {"tipo":"slide","n":"3","titulo":"A vida boa é uma prática","corpo":"Ele chamava de eudaimonia a vida plena.<br><br>Não um momento de euforia, mas uma vida inteira bem vivida."},
+   {"tipo":"fim","frase":"A calma também é um hábito.<br>Comece pequeno, mas comece.","cta":"Salve para reler quando precisar.<br>Siga @corujaanalitica"}],
+  "legenda":"Aristóteles via a felicidade não como sorte, mas como algo construído, dia após dia, por escolhas e hábitos.\n\nQue hábito pequeno você pode começar hoje? 🦉\n\n#aristoteles #filosofia #hábitos #equilíbrio #autoconhecimento #reflexão #psicologia"},
+
+ {"id":"2026-12-08-12","tipo":"simples",
+  "quadro":{"tipo":"threads","texto":"Seu cérebro não foi feito para saber de tudo o que acontece no mundo em tempo real.\n\nGuerras, crises, tragédias, opiniões, comparações. Tudo isso antes do café da manhã.\n\nDepois você se pergunta por que acorda cansado.\n\nProteger a sua atenção não é alienação. É cuidado.\n\nVocê pode se importar com o mundo sem carregá-lo inteiro nas costas."},
+  "legenda":"Escolha um ou dois momentos do dia para se informar. Fora deles, permita-se não saber de tudo. 🦉\n\n#saudemental #ansiedade #psicologia #redessociais #autocuidado #reflexão"},
+
+ {"id":"2026-12-08-19","tipo":"reel","audio":"audio/2026-12-08-19.mp3",
+  "quadros":[
+   {"texto":"Nem tudo o que você pensa","destaque":"é verdade."},
+   {"texto":"A mente ansiosa inventa histórias e conta todas com a sua voz."},
+   {"texto":"Experimente dizer: “estou tendo o pensamento de que vou fracassar.”"},
+   {"texto":"Você não é seus pensamentos.","destaque":"Você é quem os observa."}],
+  "legenda":"Essa pequena mudança de frase cria uma distância entre você e o pensamento. Ele deixa de ser uma verdade e passa a ser apenas algo que passou pela sua mente.\n\nTeste hoje e me conte. 🦉\n\n#ansiedade #pensamentos #psicologia #saudemental #mindfulness #autoconhecimento"},
+
+ {"id":"2026-12-09-08","tipo":"simples",
+  "quadro":{"tipo":"frase","titulo":"Pequenas coisas que mudam um dia inteiro:","corpo":"1. Abrir a janela antes de abrir o celular.<br><br>2. Beber água ao acordar.<br><br>3. Arrumar a cama.<br><br>4. Escrever três coisas pelas quais você é grato.<br><br>5. Respirar fundo antes de responder."},
+  "legenda":"Os primeiros minutos da manhã definem o tom do dia. Comece por você, não pelas notificações.\n\nQual destes você vai fazer amanhã? 🦉\n\n#rotina #hábitos #saudemental #psicologia #autocuidado #manhã #reflexão"},
+
+ {"id":"2026-12-09-12","tipo":"reel","audio":"audio/2026-12-09-12.mp3",
+  "quadros":[
+   {"texto":"Se a ansiedade apertar agora,","destaque":"faça comigo."},
+   {"texto":"Inspire contando até","destaque":"quatro."},
+   {"texto":"Solte devagar, contando até","destaque":"seis."},
+   {"texto":"Quando a expiração é mais longa, o corpo entende que pode descansar."},
+   {"texto":"","destaque":"Salve para quando precisar."}],
+  "legenda":"Respiração 4-6: inspire em 4 tempos, solte em 6. Repita por dois a cinco minutos.\n\nA expiração mais longa ajuda a ativar a parte do sistema nervoso responsável por descansar. Não é mágica, é fisiologia.\n\nSalve e pratique também nos dias calmos. 🦉\n\n#ansiedade #respiração #saudemental #psicologia #calma #autocuidado"},
+
+ {"id":"2026-12-09-19","tipo":"carrossel",
+  "quadros":[
+   {"tipo":"capa","pre":"3 mitos sobre a","nome":"ansiedade","sub":"que precisam acabar"},
+   {"tipo":"slide","n":"1","titulo":"\"É frescura\"","corpo":"A ansiedade envolve reações reais do corpo e do cérebro.<br><br>Ninguém escolhe sentir o coração disparar."},
+   {"tipo":"slide","n":"2","titulo":"\"É só pensar positivo\"","corpo":"Forçar pensamentos positivos raramente funciona.<br><br>O caminho é pensar de forma mais realista, não mais otimista."},
+   {"tipo":"slide","n":"3","titulo":"\"Pedir ajuda é fraqueza\"","corpo":"Buscar um psicólogo ou médico é um gesto de coragem.<br><br>Algumas travessias ficam mais leves acompanhadas."},
+   {"tipo":"fim","frase":"Entender a ansiedade é o primeiro passo<br>para não ser governado por ela.","cta":"Se precisar de ajuda agora: CVV 188.<br>Siga @corujaanalitica"}],
+  "legenda":"Muito do sofrimento de quem tem ansiedade vem da incompreensão, inclusive da própria.\n\nCompartilhe para ajudar a quebrar esses mitos. 🦉\n\n#ansiedade #saudemental #psicologia #mitos #autoconhecimento #cvv #reflexão"}
+]
