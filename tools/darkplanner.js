@@ -27,7 +27,11 @@ async function api(metodo, rota, corpo) {
 }
 
 function baixar(url, dest) {
-  execFileSync('curl', ['-sSfL', '--retry', '3', '-o', dest, url]);
+  // o arquivo pode demorar alguns segundos para aparecer no CDN (404 temporário)
+  for (let t = 0; ; t++) {
+    try { execFileSync('curl', ['-sSfL', '--retry', '3', '-o', dest, url], { stdio: 'pipe' }); return; }
+    catch (e) { if (t >= 8) throw e; execFileSync('sleep', ['10']); }
+  }
 }
 
 function narracao(rot) {
