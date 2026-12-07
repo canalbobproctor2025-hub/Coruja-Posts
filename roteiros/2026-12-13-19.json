@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-13-19",
+ "gancho": [
+  "Você falaria assim",
+  "com um amigo?"
+ ],
+ "legenda": "Muita gente acha que se cobrar duramente é o que faz melhorar. As pesquisas sobre autocompaixão sugerem outro caminho.\n\nComo você fala consigo depois de um erro? 🦉\n\n#autocompaixão #autoestima #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Marina errou um número na planilha e o chefe *percebeu*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "mao-cabeca",
+     "expressao": "surpreso",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Ela passa o dia se xingando por dentro: desatenta, burra, *incompetente*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "mao-queixo",
+     "expressao": "triste"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "À noite, uma amiga liga contando que cometeu um erro *parecido*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "celular",
+     "expressao": "neutro",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "E a Marina responde com carinho: calma, acontece, todo mundo erra. Isso não diz quem você *é*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "celular",
+     "expressao": "feliz",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "coracao",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Ela para. Por que com a amiga é tão fácil ser *gentil*? E consigo mesma, tão duro?",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "mao-queixo",
+     "expressao": "surpreso"
+    }
+   ]
+  },
+  {
+   "texto": "A psicóloga Kristin Neff estuda isso há anos. Ela chama de *autocompaixão*: tratar a si mesmo como trataria um amigo.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "julia",
+     "pose": "livro",
+     "expressao": "feliz",
+     "oculos": true,
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Kristin Neff"
+  },
+  {
+   "texto": "E as pesquisas indicam que isso não deixa ninguém acomodado. Ajuda a aprender com o erro sem se *afundar* nele.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "livro",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Errar faz parte. O jeito como você fala consigo depois do erro é que define o *próximo* passo.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "Salve para lembrar no seu próximo *erro*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

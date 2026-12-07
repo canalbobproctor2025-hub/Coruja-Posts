@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-10-21",
+ "gancho": [
+  "Você compara",
+  "seus bastidores."
+ ],
+ "legenda": "A rede social mostra o melhor momento dos outros, e a gente compara com os nossos dias comuns. Não é uma comparação justa.\n\nCom quem você anda se comparando? 🦉\n\n#comparação #autoestima #redessociais #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "Domingo à noite. A Marina abre o Instagram só para *relaxar*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "celular",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Uma amiga viajando. Outra comprando apartamento. Um colega sendo *promovido*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "tipo": "celular-grande",
+     "x": 540,
+     "y": 860,
+     "escala": 1.5,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Dez minutos depois, ela fecha o aplicativo se sentindo *atrasada* na vida.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "Em 1954, o psicólogo Leon Festinger descreveu algo bem humano: medimos nosso valor nos *comparando* com os outros.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Leon Festinger, 1954"
+  },
+  {
+   "texto": "O problema é com o que comparamos. Ela vê o *melhor* momento dos outros. E compara com os próprios dias comuns.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "tipo": "balanca",
+     "x": 540,
+     "y": 1300,
+     "escala": 1.6,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Ninguém posta a conta atrasada, a briga em casa ou a insegurança das três da *manhã*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-cabeca",
+     "expressao": "triste",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "carla",
+     "pose": "em-pe",
+     "expressao": "ansioso",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "A Marina decide fazer uma troca: vai comparar quem ela é hoje com quem ela era um ano *atrás*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "E percebe que andou muito mais do que pensava. A única comparação justa é com você *mesmo*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "Salve para lembrar quando o feed *pesar*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

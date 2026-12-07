@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-09-19",
+ "gancho": [
+  "Dez elogios.",
+  "Uma crítica."
+ ],
+ "legenda": "Não é exagero seu: o cérebro dá mais peso ao que é negativo. Saber disso ajuda a equilibrar a balança de propósito.\n\nVocê também guarda mais as críticas do que os elogios? 🦉\n\n#viésdenegatividade #autoestima #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Carla apresentou um trabalho e recebeu *dez* elogios.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "E uma única *crítica*, dita meio de passagem.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "em-pe",
+     "expressao": "surpreso",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "tiago",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Adivinha qual delas ela levou para casa? Qual repetiu no banho, no jantar e antes de *dormir*?",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "carla",
+     "tipo": "deitado",
+     "expressao": "ansioso",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Não é fraqueza da Carla. Em 2001, o psicólogo Roy Baumeister e colegas reuniram dezenas de estudos e chegaram a uma conclusão: o *ruim* pesa mais que o bom.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "livro",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Baumeister e colegas, 2001"
+  },
+  {
+   "texto": "Nosso cérebro evoluiu para notar ameaças primeiro. Para os nossos ancestrais, esquecer um perigo podia custar *caro*.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "em-pe",
+     "expressao": "surpreso",
+     "x": 440
+    },
+    {
+     "tipo": "arvore",
+     "x": 850,
+     "y": 1560,
+     "escala": 1.0
+    }
+   ]
+  },
+  {
+   "texto": "Só que hoje esse alarme dispara por um comentário, um olhar, uma mensagem *sem resposta*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "celular",
+     "expressao": "ansioso",
+     "x": 400
+    },
+    {
+     "tipo": "celular-grande",
+     "x": 800,
+     "y": 640,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Por isso, vale fazer de propósito o que o cérebro não faz sozinho: parar e *anotar* o que deu certo.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "livro",
+     "expressao": "feliz",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "A crítica pode ensinar. Mas os dez elogios também eram *verdade*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "maos-peito",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que só lembra das *críticas*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

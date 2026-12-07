@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-13-12",
+ "gancho": [
+  "Hoje alguém",
+  "vai te irritar."
+ ],
+ "legenda": "Marco Aurélio começava o dia se preparando para gente difícil. Não para se fechar, mas para não ser pego de surpresa e escolher como responder.\n\nVocê convive com alguém assim? 🦉\n\n#marcoaurelio #estoicismo #relacionamentos #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "Todo dia é a mesma coisa. O colega da Carla interrompe, reclama e *critica* tudo.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "em-pe",
+     "expressao": "ansioso",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "tiago",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "E todo dia ela volta para casa *irritada*, repetindo as conversas na cabeça.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Marco Aurélio governava o maior império do mundo. E também lidava com gente *difícil*.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Por isso, ele começava o dia com um lembrete: hoje vou encontrar pessoas intrometidas, ingratas, *arrogantes*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "livro",
+     "expressao": "neutro"
+    }
+   ],
+   "ref": "Marco Aurélio, Meditações 2.1"
+  },
+  {
+   "texto": "Não era pessimismo. Era *preparo*. Quem espera o vento não se assusta com ele.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "aponta",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Ele também lembrava que ninguém poderia *obrigá-lo* a agir da mesma forma que essas pessoas.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "A Carla testa a ideia. Antes de entrar no trabalho, respira e pensa: hoje ele vai criticar. E eu escolho como *responder*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "O colega continua o mesmo. Mas a Carla não *perde* mais o dia por causa dele.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "tiago",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que convive com gente *difícil*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

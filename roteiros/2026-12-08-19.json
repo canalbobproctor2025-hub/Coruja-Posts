@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-08-19",
+ "gancho": [
+  "Não é o trânsito.",
+  "É o que você pensa dele."
+ ],
+ "legenda": "Epicteto viveu como escravo antes de se tornar filósofo. Talvez por isso entendesse tão bem que a liberdade começa no modo como interpretamos o que acontece.\n\nQue situação do seu dia você poderia olhar de outro jeito? 🦉\n\n#estoicismo #epicteto #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Pedro está parado no trânsito. Vai chegar *atrasado* de novo.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "relogio",
+     "x": 230,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 120
+    }
+   ]
+  },
+  {
+   "texto": "Ele aperta o volante, bufa e reclama do carro da frente. O dia nem começou e já está *arruinado*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "bracos-abertos",
+     "expressao": "ansioso",
+     "entra": "baixo"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "No carro ao lado, uma mulher está no mesmo engarrafamento. Mas ela aumenta o rádio e *canta*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "ana",
+     "pose": "acena",
+     "expressao": "feliz",
+     "entra": "lado",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Mesmo trânsito. Mesmo atraso. Duas reações completamente *diferentes*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "tipo": "balanca",
+     "x": 540,
+     "y": 1300,
+     "escala": 1.6,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Há quase dois mil anos, o filósofo Epicteto escreveu: não são as coisas que nos perturbam, mas as *opiniões* que temos sobre elas.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "epicteto",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Epicteto, Manual 5"
+  },
+  {
+   "texto": "O trânsito não escolheu irritar o Pedro. Foi a história que ele contou para si mesmo: a de que o dia estava *perdido*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-queixo",
+     "expressao": "triste"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "dia perdido",
+     "tamanho": 58
+    }
+   ]
+  },
+  {
+   "texto": "Quando ele percebe isso, algo muda. Ele respira, coloca uma música e manda uma mensagem avisando que vai *atrasar*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "celular",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Nem sempre você controla o que acontece. Mas pode questionar a *história* que conta sobre o que acontece.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "Siga a Coruja para mais reflexões como essa.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

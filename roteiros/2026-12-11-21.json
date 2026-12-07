@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-11-21",
+ "gancho": [
+  "E se descobrirem",
+  "que eu não sei nada?"
+ ],
+ "legenda": "O fenômeno do impostor costuma aparecer justamente em quem se cobra muito. Olhar para o caminho percorrido ajuda a enxergar o próprio mérito.\n\nVocê já sentiu isso? 🦉\n\n#síndromedoimpostor #autoestima #carreira #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Rafael acabou de ser *promovido*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Todo mundo comemora. Mas ele só consegue pensar: foi *sorte*. Logo vão perceber que eu não sou tão bom assim.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "mao-queixo",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "sorte?",
+     "tamanho": 72
+    }
+   ]
+  },
+  {
+   "texto": "Em 1978, as psicólogas Pauline Clance e Suzanne Imes deram um nome a esse sentimento: *fenômeno do impostor*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "oculos": true,
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "julia",
+     "pose": "livro",
+     "expressao": "neutro",
+     "oculos": true,
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ],
+   "ref": "Clance e Imes, 1978"
+  },
+  {
+   "texto": "É a sensação de que suas conquistas não são *mérito* seu. De que você está enganando todo mundo.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "mao-cabeca",
+     "expressao": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "E o curioso: ele aparece muito em pessoas *competentes*. Justamente nas que mais se cobram.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "livro",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Quem realmente não sabe o que faz raramente se pergunta se *sabe*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "mao-queixo",
+     "expressao": "neutro"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "O Rafael começa a anotar o que fez para chegar ali. As noites estudando, os problemas resolvidos, os *erros* corrigidos.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "livro",
+     "expressao": "neutro",
+     "sentado": true,
+     "x": 420
+    },
+    {
+     "tipo": "pergaminho",
+     "x": 830,
+     "y": 720,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Não foi sorte. Foi caminho. E a dúvida que ele sente agora é o preço de quem está *crescendo*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "maos-peito",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que não enxerga o próprio *valor*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

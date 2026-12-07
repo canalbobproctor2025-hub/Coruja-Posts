@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-13-17",
+ "tipo": "simples",
+ "legenda": "Boa parte da ansiedade vem de tentar controlar o que não depende de nós. Separar as duas listas já alivia.\n\nO que você vai soltar hoje? 🦉\n\n#estoicismo #controle #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "dia",
+   "titulo": "O que está no seu *controle*",
+   "elementos": [
+    {
+     "tipo": "balanca",
+     "x": 540,
+     "y": 1320,
+     "escala": 1.2
+    }
+   ],
+   "texto": "*Depende de você:* suas atitudes, seus limites, como você fala consigo, o que faz agora.\n\n*Não depende:* a opinião dos outros, o passado, o resultado de tudo.",
+   "tamanho": 108
+  }
+ ]
+}

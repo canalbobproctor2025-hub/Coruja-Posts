@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-08-07",
+ "tipo": "simples",
+ "legenda": "Às vezes o corpo e a mente avisam antes de a gente perceber. Pausar não é preguiça, é manutenção.\n\nQual desses sinais você reconhece hoje? 🦉\n\n#ansiedade #cansaçomental #autocuidado #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "lilas",
+   "titulo": "Sinais de que sua mente precisa de uma *pausa*",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso",
+     "sentado": true,
+     "x": 430
+    },
+    {
+     "tipo": "coruja",
+     "x": 840,
+     "y": 1235,
+     "escala": 0.8
+    }
+   ],
+   "topo": "Coruja Analítica",
+   "texto": "Você relê a mesma frase três vezes\nPequenas coisas irritam demais\nO descanso não descansa\nTudo parece *urgente*\nVocê esquece o que foi buscar na cozinha",
+   "tamanho": 96
+  }
+ ]
+}

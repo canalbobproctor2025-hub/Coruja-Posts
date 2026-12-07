@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-09-21",
+ "gancho": [
+  "Por que a mente",
+  "não desliga à noite?"
+ ],
+ "legenda": "Tarefas inacabadas costumam ficar rondando a cabeça. Um plano simples no papel pode ajudar a mente a soltar.\n\nTeste hoje: escreva o que está pendente e quando você vai fazer. 🦉\n\n#insônia #produtividade #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Lucas deita, apaga a luz e a mente *liga*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "lucas",
+     "tipo": "deitado",
+     "expressao": "ansioso",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    }
+   ]
+  },
+  {
+   "texto": "Responder o e-mail. Pagar a conta. Ligar para a mãe. Terminar o *relatório*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "lucas",
+     "tipo": "deitado",
+     "expressao": "ansioso",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    },
+    {
+     "tipo": "pensamento",
+     "x": 260,
+     "y": 560,
+     "escala": 0.7,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 830,
+     "y": 480,
+     "escala": 0.75,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Nos anos 1920, a psicóloga Bluma Zeigarnik notou algo curioso num restaurante: os garçons lembravam muito bem dos pedidos *em aberto*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "livro",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Bluma Zeigarnik, anos 1920"
+  },
+  {
+   "texto": "Depois que a conta era paga, eles *esqueciam*. A tarefa terminada saía da memória.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "acena",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Tarefas inacabadas tendem a ficar *rondando* a mente, como abas abertas no navegador.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "E um estudo de 2011 trouxe uma boa notícia: fazer um *plano* para essas tarefas já ajuda a mente a soltar.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Masicampo e Baumeister, 2011"
+  },
+  {
+   "texto": "Então o Lucas acende a luz, pega um papel e escreve o que vai fazer e *quando* vai fazer.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "livro",
+     "expressao": "neutro",
+     "sentado": true,
+     "x": 420
+    },
+    {
+     "tipo": "pergaminho",
+     "x": 830,
+     "y": 720,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Ainda não resolveu nada. Mas a cabeça entende que nada vai ser *esquecido*. E o sono finalmente vem.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "lucas",
+     "tipo": "deitado",
+     "expressao": "fechado",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    }
+   ]
+  },
+  {
+   "texto": "Salve para testar hoje antes de *dormir*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

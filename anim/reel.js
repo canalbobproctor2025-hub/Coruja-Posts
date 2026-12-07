@@ -5,6 +5,7 @@ const { spawn, execFileSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 const A = require('./arte');
+const { resolver } = require('./elenco');
 
 const W = 1080, H = 1920, FPS = 30;
 const LEAD = 0.35; // silêncio antes da narração
@@ -47,7 +48,8 @@ function montarPagina(rot, dur, palavras, chunks, inicios) {
     const uid = `${i}`;
     const cen = A.cenario(c.cenario, W, H, uid);
     let els = '';
-    for (const e of c.elementos || []) {
+    for (const e0 of c.elementos || []) {
+      const e = resolver(e0);
       let inner;
       if (e.tipo === 'pessoa') inner = A.pessoa(e);
       else if (e.tipo === 'deitado') inner = A.deitado(e);

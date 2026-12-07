@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-11-12",
+ "gancho": [
+  "Você está vivendo",
+  "ou só repetindo?"
+ ],
+ "legenda": "Sócrates disse esta frase no próprio julgamento, segundo o relato de Platão. Examinar a vida não é ter todas as respostas, é não parar de perguntar.\n\nQual pergunta você anda evitando? 🦉\n\n#sócrates #filosofia #propósito #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Ana acorda, pega o celular, toma café correndo e vai para o *trabalho*.",
+   "cenario": "quarto-dia",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "celular",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Trabalha, volta, janta, vê uma série e dorme. E no dia seguinte, *tudo de novo*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "sentado": true,
+     "x": 440
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 220
+    }
+   ]
+  },
+  {
+   "texto": "Um dia ela percebe que não sabe dizer o que *mudou* no último ano.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "mao-queixo",
+     "expressao": "triste"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Em Atenas, há cerca de dois mil e quatrocentos anos, Sócrates passava os dias fazendo *perguntas* nas ruas.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "socrates",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "julia",
+     "pose": "em-pe",
+     "expressao": "surpreso",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Julgado e condenado, ele disse algo que atravessou os séculos: uma vida sem exame não vale a pena ser *vivida*.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "socrates",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ],
+   "ref": "Platão, Apologia de Sócrates 38a"
+  },
+  {
+   "texto": "Examinar a vida não é ter todas as respostas. É parar de vez em quando e *perguntar*.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "socrates",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "A Ana começa com duas perguntas por semana: o que eu quero manter? E o que eu quero *mudar*?",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "livro",
+     "expressao": "feliz",
+     "x": 420
+    },
+    {
+     "tipo": "pergaminho",
+     "x": 830,
+     "y": 720,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "E a vida dela ganha algo que a rotina tinha apagado: *direção*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Qual pergunta você anda *evitando*? Me conte nos comentários.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

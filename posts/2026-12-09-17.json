@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-09-17",
+ "tipo": "simples",
+ "legenda": "Pensamentos vêm e vão como nuvens. Você pode observá-los sem acreditar em todos eles.\n\nSalve para lembrar quando a mente acelerar. 🦉\n\n#pensamentos #mindfulness #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "noite",
+   "titulo": "Você não é os seus pensamentos. Você é quem *percebe* cada um deles.",
+   "elementos": [
+    {
+     "p": "marina",
+     "pose": "maos-peito",
+     "expressao": "fechado",
+     "x": 420
+    },
+    {
+     "tipo": "pensamento",
+     "x": 820,
+     "y": 980,
+     "escala": 0.6,
+     "conteudo": "rabisco"
+    }
+   ],
+   "tamanho": 104
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-10-19",
+ "gancho": [
+  "Dê nome",
+  "ao que você sente."
+ ],
+ "legenda": "Nomear uma emoção não faz ela desaparecer, mas cria um espaço entre você e ela. E nesse espaço cabe uma escolha.\n\nQual emoção você tem mais dificuldade de nomear? 🦉\n\n#inteligênciaemocional #emoções #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Bia discute com a irmã e sai batendo a *porta*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "bracos-abertos",
+     "expressao": "ansioso",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "O peito aperta, a cabeça ferve, e ela não sabe direito o que está *sentindo*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Raiva? Tristeza? Medo? Tudo vira uma coisa só, um grande *nó*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Em 2007, pesquisadores da Universidade da Califórnia mostraram fotos de rostos irritados e assustados a voluntários, dentro de um aparelho de *ressonância*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "tiago",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "entra": "lado",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ],
+   "ref": "Lieberman e colegas, 2007"
+  },
+  {
+   "texto": "Quando os voluntários davam *nome* à emoção que viam, a amígdala, uma área ligada ao alarme do cérebro, ficava menos ativa.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "livro",
+     "expressao": "feliz",
+     "x": 420
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "raiva",
+     "tamanho": 72
+    }
+   ]
+  },
+  {
+   "texto": "Nomear não apaga o que você sente. Mas cria um pouco de *distância* entre você e a emoção.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "em-pe",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "A Bia respira e diz baixinho: estou com raiva. E, por baixo da raiva, estou *magoada*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "coracao",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Só depois disso ela consegue voltar e *conversar* com a irmã.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "camila",
+     "pose": "acena",
+     "expressao": "feliz",
+     "entra": "lado",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que guarda *tudo* para si.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

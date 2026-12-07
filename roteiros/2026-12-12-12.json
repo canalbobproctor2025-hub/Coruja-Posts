@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-12-12",
+ "gancho": [
+  "Você já tem",
+  "o que um dia sonhou."
+ ],
+ "legenda": "Epicuro é lembrado como o filósofo do prazer, mas o prazer que ele defendia era simples: saber aproveitar o que já se tem.\n\nO que você tem hoje que um dia foi só um desejo? 🦉\n\n#epicuro #gratidão #filosofia #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Lucas juntou dinheiro por meses e finalmente comprou o celular que *queria*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "celular",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Na primeira semana, ele não larga o aparelho. Tudo parece *novo*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "celular",
+     "expressao": "feliz",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "Um mês depois, sai um modelo mais moderno. E o celular dele de repente parece *velho*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "celular",
+     "expressao": "triste",
+     "x": 420
+    },
+    {
+     "tipo": "celular-grande",
+     "x": 820,
+     "y": 640,
+     "escala": 0.85,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Há mais de dois mil anos, na Grécia, o filósofo Epicuro já tinha percebido esse *ciclo*.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "epicuro",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "E deixou um conselho: não estrague o que você tem desejando o que não tem. Lembre que o que você tem hoje já foi algo que você só *esperava* ter.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "epicuro",
+     "pose": "aponta",
+     "expressao": "feliz"
+    }
+   ],
+   "ref": "Epicuro, Sentenças Vaticanas 35"
+  },
+  {
+   "texto": "Hoje os psicólogos chamam isso de adaptação *hedônica*: a gente se acostuma rápido com o que conquista.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "livro",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "O Lucas faz um exercício simples: lembra como se sentiu no dia em que *comprou* o celular.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "coracao",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "A casa, o trabalho, as pessoas ao seu lado. Quanto disso você já pediu um dia em *silêncio*?",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "acena",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "joao",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que precisa lembrar de tudo o que já *conquistou*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

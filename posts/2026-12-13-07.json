@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-13-07",
+ "tipo": "carrossel",
+ "legenda": "Sêneca escreveu sobre o tempo há quase dois mil anos, e cada frase parece escrita para hoje. As ideias abaixo vêm de Sobre a brevidade da vida e das Cartas a Lucílio.\n\nQual delas mais te tocou? 🦉\n\n#sêneca #estoicismo #tempo #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "grecia",
+   "titulo": "5 lições de Sêneca sobre o *tempo*",
+   "elementos": [
+    {
+     "p": "seneca",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "x": 420
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 1080,
+     "escala": 0.9,
+     "vel": 60
+    }
+   ],
+   "topo": "Filosofia estoica",
+   "arraste": true
+  },
+  {
+   "cenario": "entardecer",
+   "titulo": "A vida não é curta",
+   "elementos": [
+    {
+     "tipo": "relogio",
+     "x": 540,
+     "y": 1120,
+     "escala": 1.4
+    }
+   ],
+   "numero": "1",
+   "texto": "Não temos pouco tempo: é que *perdemos* muito.\n(Sobre a brevidade da vida 1)"
+  },
+  {
+   "cenario": "cidade",
+   "titulo": "Pare de adiar",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-queixo",
+     "expressao": "neutro",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "2",
+   "texto": "Enquanto adiamos, a vida *passa*.\n(Cartas a Lucílio 1)"
+  },
+  {
+   "cenario": "amanhecer",
+   "titulo": "Abrace cada hora",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "3",
+   "texto": "Quem se apropria do dia de hoje depende menos do *amanhã*.\n(Cartas a Lucílio 1)"
+  },
+  {
+   "cenario": "noite",
+   "titulo": "Ninguém devolve os anos",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "maos-peito",
+     "expressao": "fechado",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "4",
+   "texto": "O tempo perdido não volta. Por isso merece mais *cuidado* que o dinheiro.\n(Sobre a brevidade da vida 8)"
+  },
+  {
+   "cenario": "lilas",
+   "titulo": "Viver se aprende",
+   "elementos": [
+    {
+     "p": "seneca",
+     "pose": "livro",
+     "expressao": "neutro",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "5",
+   "texto": "Para Sêneca, é preciso a vida inteira para *aprender* a viver.\n(Sobre a brevidade da vida 7)"
+  },
+  {
+   "cenario": "noite",
+   "titulo": "Qual delas mais *te tocou*?",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1290,
+     "escala": 1.3
+    }
+   ],
+   "texto": "Salve para reler quando o tempo parecer pouco."
+  }
+ ]
+}

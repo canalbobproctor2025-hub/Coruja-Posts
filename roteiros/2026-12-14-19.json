@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-14-19",
+ "gancho": [
+  "Um não para os outros",
+  "pode ser um sim para você."
+ ],
+ "legenda": "Dizer sim para tudo parece gentileza, mas muitas vezes é medo de decepcionar. Limites também são uma forma de cuidado.\n\nPara quem você precisa aprender a dizer não? 🦉\n\n#limites #autocuidado #relacionamentos #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Camila nunca diz *não*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "acena",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Cobre o colega, ajuda a prima na mudança, aceita o jantar que não queria e fica até tarde no *trabalho*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "celular",
+     "expressao": "neutro",
+     "x": 420
+    },
+    {
+     "tipo": "celular-grande",
+     "x": 820,
+     "y": 640,
+     "escala": 0.85,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Todo mundo gosta dela. Mas, no fim do dia, ela está sempre *exausta*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "camila",
+     "tipo": "deitado",
+     "expressao": "triste",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    }
+   ]
+  },
+  {
+   "texto": "E sente culpa até de descansar, como se precisasse *merecer* um tempo para si.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "culpa",
+     "tamanho": 72
+    }
+   ]
+  },
+  {
+   "texto": "Dizer sim para tudo parece bondade. Mas muitas vezes é *medo*: de decepcionar, de ser rejeitada, de deixar de ser querida.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    }
+   ]
+  },
+  {
+   "texto": "Cada sim que você dá sem querer é um não que você diz às suas próprias *necessidades*.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "tipo": "balanca",
+     "x": 540,
+     "y": 1300,
+     "escala": 1.6,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "A Camila começa pelo mais simples: hoje eu não vou poder. E percebe que as pessoas *entendem*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "maos-peito",
+     "expressao": "neutro",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "julia",
+     "pose": "acena",
+     "expressao": "feliz",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Quem gosta de você de verdade continua por perto, mesmo quando você diz *não*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que precisa aprender a dizer *não*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

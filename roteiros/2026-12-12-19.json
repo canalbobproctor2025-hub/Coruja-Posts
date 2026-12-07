@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-12-19",
+ "gancho": [
+  "Procrastinar",
+  "não é preguiça."
+ ],
+ "legenda": "A gente costuma adiar o que traz desconforto, não o que é difícil. Começar pequeno diminui o peso da tarefa.\n\nO que você vai fazer hoje nos seus dez minutos? 🦉\n\n#procrastinação #produtividade #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Bia precisa escrever o *TCC*. Faltam três semanas.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "x": 320,
+     "escala": 1.1
+    },
+    {
+     "tipo": "mesa",
+     "x": 740,
+     "y": 1560,
+     "escala": 0.8,
+     "notebook": true
+    }
+   ]
+  },
+  {
+   "texto": "Ela abre o arquivo, olha a página em branco e, de repente, lembra que precisa arrumar o *armário*.",
+   "cenario": "quarto-dia",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "aponta",
+     "expressao": "surpreso"
+    }
+   ]
+  },
+  {
+   "texto": "Depois lava a louça. Depois vê um vídeo. E à noite se sente *culpada*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "bia",
+     "tipo": "deitado",
+     "expressao": "triste",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    }
+   ]
+  },
+  {
+   "texto": "O pesquisador canadense Tim Pychyl estuda a procrastinação há décadas. E a conclusão surpreende: ela tem mais a ver com *emoção* do que com tempo.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Sirois e Pychyl, 2013"
+  },
+  {
+   "texto": "A gente adia o que gera desconforto: medo de errar, tédio, insegurança. E o adiamento traz um *alívio* rápido.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "celular",
+     "expressao": "neutro",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "Mas o alívio dura pouco. E a tarefa volta *maior*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Então a Bia muda o combinado. Em vez de escrever o TCC inteiro, ela se compromete com só *dez minutos*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "livro",
+     "expressao": "neutro"
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 60
+    }
+   ]
+  },
+  {
+   "texto": "Quase sempre, os dez minutos viram uma hora. O difícil nunca foi a tarefa. Era *começar*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Salve e comece hoje com os seus dez *minutos*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

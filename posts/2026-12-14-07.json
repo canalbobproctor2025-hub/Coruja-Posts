@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-14-07",
+ "tipo": "simples",
+ "legenda": "Calma não costuma vir de grandes mudanças. Vem de gestos pequenos, repetidos.\n\nQual desses você vai fazer hoje? 🦉\n\n#calma #autocuidado #ansiedade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "amanhecer",
+   "titulo": "Coisas pequenas que *acalmam* a mente",
+   "elementos": [
+    {
+     "p": "camila",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "x": 430
+    },
+    {
+     "tipo": "coruja",
+     "x": 840,
+     "y": 1235,
+     "escala": 0.8
+    }
+   ],
+   "texto": "Uma caminhada sem celular\nArrumar só uma gaveta\nEscrever o que está na cabeça\nSoltar o ar *devagar*\nConversar com alguém de confiança",
+   "tamanho": 100
+  }
+ ]
+}

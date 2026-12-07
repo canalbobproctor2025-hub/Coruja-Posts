@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-13-21",
+ "gancho": [
+  "Já estraguei tudo.",
+  "Será mesmo?"
+ ],
+ "legenda": "O pensamento tudo ou nada transforma um tropeço em fracasso total. Reconhecer esse padrão é o primeiro passo para sair dele.\n\nEm que área da sua vida você pensa assim? 🦉\n\n#distorçõescognitivas #hábitos #terapiacognitiva #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "Na segunda-feira, o Tiago começou a ir para a *academia*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Foi na segunda, na terça e na quarta. Mas na quinta choveu, e ele *faltou*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "mao-queixo",
+     "expressao": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "E aí veio o pensamento: já estraguei tudo. Não adianta mais. Eu nunca consigo *nada*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "nunca consigo",
+     "tamanho": 52
+    }
+   ]
+  },
+  {
+   "texto": "O psiquiatra Aaron Beck, criador da terapia cognitiva, chamava isso de pensamento *tudo ou nada*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Aaron Beck, terapia cognitiva"
+  },
+  {
+   "texto": "É quando a mente só enxerga dois extremos: perfeito ou *fracasso*. Sem nada no meio.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "tipo": "balanca",
+     "x": 540,
+     "y": 1300,
+     "escala": 1.6,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Mas três dias de treino continuam sendo três dias. Uma falta não *apaga* o que já foi feito.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "x": 420
+    },
+    {
+     "tipo": "pergaminho",
+     "x": 830,
+     "y": 720,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "O Tiago troca a pergunta. Em vez de pensar se estragou tudo, ele pensa no próximo *passo*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "aponta",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Na sexta, ele volta. Não perfeito, mas *presente*. E é assim que hábitos de verdade se constroem.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que desiste na primeira *falha*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

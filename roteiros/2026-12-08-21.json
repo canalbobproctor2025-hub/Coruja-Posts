@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-08-21",
+ "gancho": [
+  "Ninguém está",
+  "te olhando tanto assim."
+ ],
+ "legenda": "A sensação de que todos repararam no seu erro costuma ser muito maior do que a realidade. Os psicólogos chamam isso de efeito holofote.\n\nQual mico você ainda lembra, mesmo anos depois? 🦉\n\n#efeitoholofote #vergonha #ansiedadesocial #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "A Júlia tropeça na entrada do escritório e derruba o *café* na blusa.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "julia",
+     "pose": "bracos-abertos",
+     "expressao": "surpreso",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "Ela passa o resto do dia certa de que *todo mundo* viu. E de que todos estão comentando.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "julia",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "À noite, ela ainda repassa a cena na cabeça, de novo e de *novo*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "julia",
+     "tipo": "deitado",
+     "expressao": "ansioso",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    },
+    {
+     "tipo": "relogio",
+     "x": 250,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 60
+    }
+   ]
+  },
+  {
+   "texto": "Em 2000, o psicólogo Thomas Gilovich fez um experimento curioso. Pediu a estudantes que vestissem uma camiseta *constrangedora* e entrassem numa sala cheia.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "tiago",
+     "pose": "em-pe",
+     "expressao": "surpreso",
+     "entra": "lado",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ],
+   "ref": "Gilovich, Medvec e Savitsky, 2000"
+  },
+  {
+   "texto": "Eles achavam que metade da sala ia reparar. Na verdade, só cerca de *um quarto* reparou.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "bracos-abertos",
+     "expressao": "surpreso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "só 1/4",
+     "tamanho": 70
+    }
+   ]
+  },
+  {
+   "texto": "Os pesquisadores chamaram isso de *efeito holofote*: a sensação de que estamos sempre no centro do palco.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "julia",
+     "pose": "em-pe",
+     "expressao": "surpreso"
+    }
+   ]
+  },
+  {
+   "texto": "A verdade é que cada pessoa está ocupada demais com o próprio *holofote*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "celular",
+     "expressao": "neutro",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "carla",
+     "pose": "celular",
+     "expressao": "neutro",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Na próxima vez que errar em público, lembre: quase ninguém está prestando tanta *atenção* quanto você imagina.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "julia",
+     "pose": "maos-peito",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que ainda pensa naquele *mico* de anos atrás.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

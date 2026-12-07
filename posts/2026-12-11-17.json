@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-11-17",
+ "tipo": "simples",
+ "legenda": "Quando a ansiedade chega, a mente tende a correr para o pior cenário. Três perguntas ajudam a trazer a atenção de volta para o agora.\n\nSalve e use na próxima crise. 🦉\n\n#ansiedade #terapiacognitiva #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "amanhecer",
+   "titulo": "3 perguntas para quando a *ansiedade* chegar",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "maos-peito",
+     "expressao": "fechado",
+     "x": 430
+    },
+    {
+     "tipo": "coruja",
+     "x": 840,
+     "y": 1235,
+     "escala": 0.8
+    }
+   ],
+   "topo": "Salve para usar depois",
+   "texto": "1. Isso é um fato ou uma *suposição*?\n2. O que eu posso fazer nos próximos *5 minutos*?\n3. O que eu diria a um *amigo* nessa situação?",
+   "tamanho": 100
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-09-07",
+ "tipo": "carrossel",
+ "legenda": "A mente ansiosa costuma cair sempre nas mesmas armadilhas. Reconhecer o padrão é o primeiro passo para não acreditar em tudo o que ela diz.\n\nQual delas aparece mais em você? 🦉\n\n#ansiedade #terapiacognitiva #distorçõescognitivas #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "noite",
+   "titulo": "5 armadilhas do pensamento que alimentam a *ansiedade*",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso",
+     "x": 420
+    },
+    {
+     "tipo": "pensamento",
+     "x": 820,
+     "y": 980,
+     "escala": 0.6,
+     "conteudo": "rabisco"
+    }
+   ],
+   "topo": "Psicologia",
+   "arraste": true
+  },
+  {
+   "cenario": "entardecer",
+   "titulo": "Catastrofizar",
+   "elementos": [
+    {
+     "p": "julia",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "1",
+   "texto": "Imaginar sempre o pior cenário possível, como se ele fosse o mais *provável*."
+  },
+  {
+   "cenario": "lilas",
+   "titulo": "Ler mentes",
+   "elementos": [
+    {
+     "p": "carla",
+     "pose": "mao-queixo",
+     "expressao": "neutro",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "2",
+   "texto": "Ter certeza do que os outros pensam de você, sem nenhuma *prova*."
+  },
+  {
+   "cenario": "dia",
+   "titulo": "Tudo ou nada",
+   "elementos": [
+    {
+     "tipo": "balanca",
+     "x": 540,
+     "y": 1320,
+     "escala": 1.1
+    }
+   ],
+   "numero": "3",
+   "texto": "Ou é perfeito, ou é um fracasso. Sem *meio-termo*."
+  },
+  {
+   "cenario": "cidade",
+   "titulo": "Generalizar",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "em-pe",
+     "expressao": "triste",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "4",
+   "texto": "Um erro vira prova de que você *sempre* erra e *nunca* acerta."
+  },
+  {
+   "cenario": "quarto-noite",
+   "titulo": "Personalizar",
+   "elementos": [
+    {
+     "p": "bia",
+     "pose": "maos-peito",
+     "expressao": "triste",
+     "escala": 0.8,
+     "y": 1330
+    }
+   ],
+   "numero": "5",
+   "texto": "Achar que tudo de ruim que acontece ao redor é *culpa sua*."
+  },
+  {
+   "cenario": "noite",
+   "titulo": "Qual delas *aparece* mais em você?",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1290,
+     "escala": 1.3
+    }
+   ],
+   "texto": "Perceber o padrão já tira um pouco da força dele. Salve e compartilhe."
+  }
+ ]
+}

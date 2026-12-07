@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-08-12",
+ "gancho": [
+  "Três da manhã.",
+  "E a mente não para."
+ ],
+ "cenas": [
+  {
+   "texto": "São *três* da manhã. E a Ana está acordada, olhando para o teto.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "tipo": "deitado",
+     "x": 540,
+     "y": 1480,
+     "escala": 1.25,
+     "pele": "#B7794E",
+     "estilo": "longo",
+     "cabelo": "#3A2418",
+     "expressao": "ansioso",
+     "roupa": "#5E7FB8"
+    },
+    {
+     "tipo": "relogio",
+     "x": 250,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 40
+    }
+   ]
+  },
+  {
+   "texto": "Amanhã tem uma reunião importante. E a cabeça dela já ensaiou tudo o que pode dar *errado*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "x": 540,
+     "y": 1500,
+     "escala": 1.15,
+     "pele": "#B7794E",
+     "estilo": "longo",
+     "cabelo": "#3A2418",
+     "roupa": "#5E7FB8",
+     "cinto": "none",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "entra": "baixo"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "E se eu esquecer o que ia dizer? E se me acharem *incapaz*? E se eu perder o emprego?",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2,
+     "pele": "#B7794E",
+     "estilo": "longo",
+     "cabelo": "#3A2418",
+     "roupa": "#5E7FB8",
+     "cinto": "none",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 260,
+     "y": 560,
+     "escala": 0.7,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 830,
+     "y": 480,
+     "escala": 0.75,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Cada pensamento puxa outro. O coração acelera. E o *sono* vai embora.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "tipo": "relogio",
+     "x": 540,
+     "y": 760,
+     "escala": 2.2,
+     "vel": 220,
+     "entra": "aparece"
+    },
+    {
+     "tipo": "deitado",
+     "x": 540,
+     "y": 1560,
+     "escala": 1.1,
+     "pele": "#B7794E",
+     "estilo": "longo",
+     "cabelo": "#3A2418",
+     "expressao": "ansioso",
+     "roupa": "#5E7FB8"
+    }
+   ]
+  },
+  {
+   "texto": "Há quase dois mil anos, o filósofo Sêneca escreveu a um amigo: sofremos mais na *imaginação* do que na realidade.",
+   "cenario": "grecia",
+   "ref": "Sêneca, Cartas a Lucílio 13",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "x": 540,
+     "y": 1540,
+     "escala": 1.25,
+     "pele": "#E0A97A",
+     "estilo": "careca",
+     "cabelo": "#8A8A8A",
+     "barba": "#9A9A9A",
+     "roupa": "#F3E6CF",
+     "manto": "#C8452D",
+     "cinto": "none",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ]
+  },
+  {
+   "texto": "No dia seguinte, a reunião acontece. E não é nem de longe o *desastre* que ela imaginou.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "tipo": "mesa",
+     "x": 540,
+     "y": 1520,
+     "escala": 1,
+     "notebook": true,
+     "xicara": true
+    },
+    {
+     "tipo": "pessoa",
+     "x": 300,
+     "y": 1560,
+     "escala": 1,
+     "pele": "#B7794E",
+     "estilo": "coque",
+     "cabelo": "#3A2418",
+     "roupa": "#E08A3C",
+     "cinto": "none",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "entra": "lado"
+    },
+    {
+     "tipo": "pessoa",
+     "x": 800,
+     "y": 1560,
+     "escala": 1,
+     "pele": "#6B4330",
+     "estilo": "curto",
+     "roupa": "#4C7A9E",
+     "cinto": "none",
+     "pose": "acena",
+     "expressao": "feliz",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Na próxima vez que a mente acelerar de madrugada, lembre: o que você imagina às três da manhã quase nunca é o que *acontece*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "x": 540,
+     "y": 1540,
+     "escala": 1.2,
+     "pele": "#B7794E",
+     "estilo": "longo",
+     "cabelo": "#3A2418",
+     "roupa": "#5E7FB8",
+     "cinto": "none",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "Mande para alguém que *pensa demais* à noite.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ],
+ "legenda": "Sêneca escreveu isso a um amigo há quase dois mil anos, e continua atual para quem vive com a mente acelerada à noite.\n\nO medo antecipa cenários que, na maioria das vezes, nunca chegam a acontecer.\n\nVocê também ensaia tragédias de madrugada? 🦉\n\n#ansiedade #insônia #sêneca #estoicismo #psicologia #saudemental #autoconhecimento #reflexão #filosofia"
+}

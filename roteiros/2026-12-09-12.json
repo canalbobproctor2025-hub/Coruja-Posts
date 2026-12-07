@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-09-12",
+ "gancho": [
+  "O obstáculo",
+  "virou o caminho."
+ ],
+ "legenda": "Marco Aurélio escreveu as Meditações só para si mesmo, sem imaginar que seriam lidas séculos depois. Esta é uma das ideias mais poderosas do livro.\n\nQue obstáculo está te ensinando algo agora? 🦉\n\n#marcoaurelio #estoicismo #resiliência #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Rafael passou meses preparando um projeto. E hoje recebeu a resposta: *não*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "celular",
+     "expressao": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Ele chega em casa, se joga no sofá e pensa: foi tudo *tempo perdido*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "tempo perdido",
+     "tamanho": 52
+    }
+   ]
+  },
+  {
+   "texto": "Quase dois mil anos atrás, um imperador romano escrevia à noite num caderno que nunca pensou em *publicar*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "livro",
+     "expressao": "neutro",
+     "entra": "baixo"
+    },
+    {
+     "tipo": "vela",
+     "x": 860,
+     "y": 1540,
+     "escala": 1.1
+    }
+   ]
+  },
+  {
+   "texto": "Era Marco Aurélio. E numa dessas noites ele anotou: o que impede a ação faz a ação *avançar*. O que está no caminho se torna o *caminho*.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "aponta",
+     "expressao": "neutro"
+    }
+   ],
+   "ref": "Marco Aurélio, Meditações 5.20"
+  },
+  {
+   "texto": "Para ele, um obstáculo não era o fim da estrada. Era *material* de trabalho.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "marco",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "No dia seguinte, o Rafael pede para saber o que faltou no projeto. E descobre três pontos que ele nunca tinha *visto*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "mao-queixo",
+     "expressao": "surpreso",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "tiago",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "lado",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "O não não apagou o trabalho dele. Mostrou exatamente onde *crescer*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "bracos-abertos",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Qual obstáculo na sua vida pode estar, na verdade, mostrando o *caminho*?",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "Salve para reler no próximo dia *difícil*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

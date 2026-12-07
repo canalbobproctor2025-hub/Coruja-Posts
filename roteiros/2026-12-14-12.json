@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-14-12",
+ "gancho": [
+  "Enquanto você adia,",
+  "a vida passa."
+ ],
+ "legenda": "Esta frase abre a primeira carta de Sêneca a Lucílio. O momento certo raramente chega sozinho: quase sempre ele é construído.\n\nO que você está adiando? 🦉\n\n#sêneca #estoicismo #procrastinação #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Pedro quer escrever um livro desde os *vinte* anos.",
+   "cenario": "quarto-dia",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "livro",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Mas sempre falta algo: tempo, dinheiro, o momento *certo*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true,
+     "x": 440
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 90
+    }
+   ]
+  },
+  {
+   "texto": "Primeiro, quando terminar a faculdade. Depois, quando mudar de emprego. Depois, quando as coisas se *acalmarem*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "em-pe",
+     "expressao": "neutro"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "depois...",
+     "tamanho": 64
+    }
+   ]
+  },
+  {
+   "texto": "Um dia, ele percebe que já tem *quarenta*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-cabeca",
+     "expressao": "surpreso"
+    }
+   ]
+  },
+  {
+   "texto": "Na primeira carta ao amigo Lucílio, Sêneca escreveu: enquanto adiamos, a vida *passa*.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "seneca",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Sêneca, Cartas a Lucílio 1"
+  },
+  {
+   "texto": "Para ele, a espera era um dos maiores obstáculos para viver: depende do amanhã e *perde* o hoje.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "seneca",
+     "pose": "bracos-abertos",
+     "expressao": "neutro"
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 120
+    }
+   ]
+  },
+  {
+   "texto": "O Pedro para de esperar o momento certo. Escreve uma página por *dia*. Mesmo nos dias ruins.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.1
+    },
+    {
+     "tipo": "mesa",
+     "x": 740,
+     "y": 1560,
+     "escala": 0.8,
+     "notebook": true,
+     "xicara": true
+    }
+   ]
+  },
+  {
+   "texto": "Um ano depois, tem trezentas e sessenta e cinco páginas. O momento certo nunca chegou. Ele *criou* o momento.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "livro",
+     "expressao": "feliz",
+     "x": 420
+    },
+    {
+     "tipo": "livro",
+     "x": 830,
+     "y": 700,
+     "escala": 1.2,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "O que você está adiando? Me conte nos *comentários*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

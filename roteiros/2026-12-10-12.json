@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-10-12",
+ "gancho": [
+  "A vida não é curta.",
+  "Nós é que a gastamos."
+ ],
+ "legenda": "Sêneca dizia que protegemos nosso dinheiro com cuidado, mas entregamos nosso tempo a qualquer um. Dois mil anos depois, o celular só deixou isso mais evidente.\n\nPara onde está indo o seu tempo? 🦉\n\n#sêneca #estoicismo #tempo #hábitos #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "O Tiago diz que não tem *tempo* para nada.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "relogio",
+     "x": 250,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 150
+    }
+   ]
+  },
+  {
+   "texto": "Não lê, não treina, não visita os pais. Falta tempo para tudo o que *importa*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "mao-queixo",
+     "expressao": "triste",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "Mas, numa noite qualquer, ele olha o celular e vê: três horas de *tela* naquele dia.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "celular",
+     "expressao": "surpreso",
+     "x": 420
+    },
+    {
+     "tipo": "celular-grande",
+     "x": 810,
+     "y": 640,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Há quase dois mil anos, Sêneca escreveu um texto inteiro sobre isso. E começou assim: não é que tenhamos pouco tempo. É que *perdemos* muito.",
+   "cenario": "grecia",
+   "elementos": [
+    {
+     "p": "seneca",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Sêneca, Sobre a brevidade da vida 1"
+  },
+  {
+   "texto": "Ele dizia que ninguém deixa que levem seu dinheiro. Mas entregamos o nosso tempo a qualquer um, como se ele fosse *infinito*.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "seneca",
+     "pose": "bracos-abertos",
+     "expressao": "neutro"
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 90
+    }
+   ]
+  },
+  {
+   "texto": "O Tiago não larga o celular de uma vez. Ele começa *pequeno*: vinte minutos de leitura antes de dormir.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "livro",
+     "expressao": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Em um mês, termina o primeiro livro do ano. O tempo não *aumentou*. Ele só passou a ter dono.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "livro",
+     "expressao": "feliz",
+     "x": 440
+    },
+    {
+     "tipo": "livro",
+     "x": 830,
+     "y": 700,
+     "escala": 1.2,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Para onde está indo o *seu* tempo?",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "tiago",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "Siga a Coruja para pensar sobre isso todos os *dias*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

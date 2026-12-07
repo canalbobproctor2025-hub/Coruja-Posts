@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-11-19",
+ "gancho": [
+  "Seu corpo tem",
+  "um freio natural."
+ ],
+ "legenda": "Soltar o ar mais devagar do que puxa é uma das formas mais simples de sinalizar calma para o corpo. Não substitui tratamento, mas ajuda no momento de aperto.\n\nSe a ansiedade é frequente e intensa, procure um psicólogo. 🦉\n\n#ansiedade #respiração #calma #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "Faltam cinco minutos para a entrevista de emprego do *Pedro*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "em-pe",
+     "expressao": "ansioso"
+    },
+    {
+     "tipo": "relogio",
+     "x": 250,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 100
+    }
+   ]
+  },
+  {
+   "texto": "O coração dispara, as mãos suam e a respiração fica curta e *rápida*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso"
+    }
+   ]
+  },
+  {
+   "texto": "É o corpo se preparando para um perigo. O mesmo sistema que ajudava nossos ancestrais a *fugir*.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "em-pe",
+     "expressao": "surpreso",
+     "x": 440
+    },
+    {
+     "tipo": "arvore",
+     "x": 850,
+     "y": 1560,
+     "escala": 1.0
+    }
+   ]
+  },
+  {
+   "texto": "Mas existe um *freio*. E ele está na própria respiração.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "maos-peito",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Quando a expiração fica mais longa que a inspiração, o corpo tende a *desacelerar*. É um sinal de que está tudo bem.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "coracao",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "O Pedro tenta: puxa o ar contando até quatro. Solta devagar, contando até *seis*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "texto",
+     "entra": "aparece",
+     "texto": "4 · 6",
+     "tamanho": 80
+    }
+   ]
+  },
+  {
+   "texto": "Uma vez. Duas. Cinco vezes. O coração ainda bate forte, mas a cabeça volta a *pensar*.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "em-pe",
+     "expressao": "neutro"
+    }
+   ]
+  },
+  {
+   "texto": "Ele entra na sala ainda nervoso. Mas, desta vez, *presente*.",
+   "cenario": "escritorio",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "acena",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "julia",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Se a ansiedade for frequente e intensa, procure ajuda profissional. E salve este vídeo para quando *precisar*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

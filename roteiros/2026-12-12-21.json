@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-12-21",
+ "gancho": [
+  "A pesquisa mais longa",
+  "sobre felicidade."
+ ],
+ "legenda": "O Estudo de Desenvolvimento Adulto de Harvard acompanha vidas desde 1938. A lição mais repetida pelos pesquisadores é sobre as pessoas ao nosso lado.\n\nMarque alguém que faz a sua vida melhor. 🦉\n\n#felicidade #relacionamentos #amizade #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "Em 1938, a Universidade Harvard começou a acompanhar a vida de centenas de *jovens*.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "pedro",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "x": 250,
+     "escala": 0.95
+    },
+    {
+     "p": "lucas",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 540,
+     "escala": 0.95
+    },
+    {
+     "p": "tiago",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "x": 830,
+     "escala": 0.95
+    }
+   ],
+   "ref": "Estudo de Desenvolvimento Adulto de Harvard"
+  },
+  {
+   "texto": "A ideia era descobrir o que faz uma pessoa viver bem. E o estudo *continua* até hoje, mais de oitenta anos depois.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "livro",
+     "expressao": "neutro",
+     "x": 440
+    },
+    {
+     "tipo": "relogio",
+     "x": 830,
+     "y": 560,
+     "escala": 1.1,
+     "vel": 120
+    }
+   ]
+  },
+  {
+   "texto": "Muitos daqueles jovens seguiram caminhos diferentes. Alguns ficaram *ricos*. Outros, nem tanto.",
+   "cenario": "cidade",
+   "elementos": [
+    {
+     "p": "rafael",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "lucas",
+     "pose": "em-pe",
+     "expressao": "neutro",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Quando os pesquisadores olharam para tudo, uma coisa se destacou mais do que dinheiro ou *fama*.",
+   "cenario": "noite",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "mao-queixo",
+     "expressao": "neutro"
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "pergunta",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "As pessoas com relações próximas e de *confiança* eram mais felizes. E, em média, mais saudáveis também.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "joao",
+     "pose": "acena",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "ana",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "O psiquiatra Robert Waldinger, atual diretor do estudo, resume assim: bons *relacionamentos* nos mantêm mais felizes e mais saudáveis.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "feliz"
+    }
+   ],
+   "ref": "Robert Waldinger"
+  },
+  {
+   "texto": "O seu João sabe disso sem ler pesquisa nenhuma. Toda quarta-feira ele liga para um velho *amigo*.",
+   "cenario": "sala",
+   "elementos": [
+    {
+     "p": "joao",
+     "pose": "celular",
+     "expressao": "feliz",
+     "sentado": true
+    }
+   ]
+  },
+  {
+   "texto": "Talvez a pergunta não seja quanto você conquistou. Mas com *quem* você está dividindo a vida.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "joao",
+     "pose": "em-pe",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "lucas",
+     "pose": "acena",
+     "expressao": "feliz",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Mande este vídeo para alguém que faz parte da sua *vida*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

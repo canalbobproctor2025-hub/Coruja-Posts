@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-14-21",
+ "gancho": [
+  "Um exercício",
+  "de cinco minutos."
+ ],
+ "legenda": "O exercício das três coisas boas foi testado pelo psicólogo Martin Seligman e colegas. É simples, cabe antes de dormir e treina o olhar.\n\nQuais são as suas três coisas boas de hoje? 🦉\n\n#gratidão #psicologiapositiva #bemestar #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "cenas": [
+  {
+   "texto": "Fim de semana. A Ana deita e repassa tudo o que deu *errado*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "ana",
+     "tipo": "deitado",
+     "expressao": "triste",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    }
+   ]
+  },
+  {
+   "texto": "O atraso, a discussão, a tarefa que ficou para depois. A mente parece um *arquivo* de problemas.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "mao-cabeca",
+     "expressao": "ansioso",
+     "sentado": true
+    },
+    {
+     "tipo": "pensamento",
+     "x": 790,
+     "y": 620,
+     "escala": 1,
+     "conteudo": "rabisco",
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Em 2005, o psicólogo Martin Seligman e colegas testaram um exercício muito *simples*.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "livro",
+     "expressao": "neutro",
+     "entra": "baixo"
+    }
+   ],
+   "ref": "Seligman e colegas, 2005"
+  },
+  {
+   "texto": "Toda noite, durante uma semana, os participantes anotavam três coisas que tinham dado *certo* no dia. E por que tinham dado certo.",
+   "cenario": "dia",
+   "elementos": [
+    {
+     "p": "pesquisador",
+     "pose": "aponta",
+     "expressao": "feliz",
+     "x": 420
+    },
+    {
+     "tipo": "pergaminho",
+     "x": 830,
+     "y": 720,
+     "escala": 0.9,
+     "entra": "aparece"
+    }
+   ]
+  },
+  {
+   "texto": "Nos meses seguintes, muitos deles relataram se sentir mais *felizes*.",
+   "cenario": "entardecer",
+   "elementos": [
+    {
+     "p": "lucas",
+     "pose": "bracos-abertos",
+     "expressao": "feliz",
+     "x": 300,
+     "escala": 1.0
+    },
+    {
+     "p": "carla",
+     "pose": "acena",
+     "expressao": "feliz",
+     "x": 790,
+     "escala": 1.0,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "texto": "Não porque a vida mudou. Mas porque o olhar foi *treinado* para ver o que também estava lá.",
+   "cenario": "amanhecer",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "maos-peito",
+     "expressao": "fechado"
+    }
+   ]
+  },
+  {
+   "texto": "A Ana tenta: o café quente de manhã, a mensagem de uma amiga, a risada no almoço. Três coisas *pequenas*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "ana",
+     "pose": "livro",
+     "expressao": "feliz",
+     "sentado": true,
+     "x": 440
+    },
+    {
+     "tipo": "vela",
+     "x": 840,
+     "y": 1540,
+     "escala": 1.0
+    }
+   ]
+  },
+  {
+   "texto": "Ela dorme com a mesma vida de antes. Mas com um olhar um pouco mais *gentil*.",
+   "cenario": "quarto-noite",
+   "elementos": [
+    {
+     "p": "ana",
+     "tipo": "deitado",
+     "expressao": "fechado",
+     "x": 540,
+     "y": 1520,
+     "escala": 1.2
+    }
+   ]
+  },
+  {
+   "texto": "Quais são as suas três coisas boas de hoje? Escreva nos *comentários*.",
+   "cenario": "lilas",
+   "elementos": [
+    {
+     "tipo": "coruja",
+     "x": 540,
+     "y": 1420,
+     "escala": 1.6,
+     "entra": "baixo"
+    }
+   ]
+  }
+ ]
+}

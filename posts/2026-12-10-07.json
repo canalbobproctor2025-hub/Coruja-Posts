@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-10-07",
+ "tipo": "simples",
+ "legenda": "Epicteto ensinava que o sofrimento muitas vezes nasce da interpretação, e não do fato em si. Mudar a interpretação é um treino diário.\n\nQue situação você poderia olhar de outro jeito hoje? 🦉\n\n#epicteto #estoicismo #psicologia #saudemental #autoconhecimento #reflexão #filosofia",
+ "slides": [
+  {
+   "cenario": "grecia",
+   "titulo": "“Não são as coisas que nos perturbam, mas as *opiniões* que temos sobre elas.”",
+   "elementos": [
+    {
+     "p": "epicteto",
+     "pose": "aponta",
+     "expressao": "neutro",
+     "escala": 1.0
+    }
+   ],
+   "topo": "Epicteto, Manual 5",
+   "tamanho": 100
+  }
+ ]
+}
